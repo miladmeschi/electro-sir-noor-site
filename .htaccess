@@ -1,0 +1,46 @@
+# ============================================================
+#  الکترو سیر نور — تنظیمات هاست اشتراکی (Apache / LiteSpeed)
+#  این فایل را در public_html کنار index.html قرار دهید.
+#  اگر هاست شما Netlify یا Cloudflare Pages است، فایل _headers کافی است.
+# ============================================================
+
+Options -Indexes
+DirectoryIndex index.html
+
+# صفحه خطای اختصاصی
+ErrorDocument 404 /404.html
+
+# ---------- فشرده‌سازی ----------
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+    AddOutputFilterByType DEFLATE application/javascript application/json
+    AddOutputFilterByType DEFLATE image/svg+xml application/xml
+</IfModule>
+
+# ---------- کش مرورگر ----------
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css              "access plus 7 days"
+    ExpiresByType application/javascript "access plus 7 days"
+    ExpiresByType image/jpeg            "access plus 30 days"
+    ExpiresByType image/png             "access plus 30 days"
+    ExpiresByType image/webp            "access plus 30 days"
+    ExpiresByType image/svg+xml         "access plus 30 days"
+    ExpiresByType font/ttf              "access plus 30 days"
+    ExpiresByType text/html             "access plus 0 seconds"
+</IfModule>
+
+# ---------- هدرهای امنیتی ----------
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "DENY"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    # اگر مطمئن شدید، می‌توانید CSP را هم فعال کنید:
+    # Header set Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; base-uri 'self'; frame-ancestors 'none'"
+</IfModule>
+
+# ---------- جلوگیری از دسترسی به فایل‌های سیستمی ----------
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>

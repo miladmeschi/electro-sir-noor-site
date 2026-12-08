@@ -1,0 +1,15 @@
+# فایل‌های سیستمی و موقت — نباید در ریپو باشند
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ویرایشگرها
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# خروجی‌ها
+*.zip
+*.log
+node_modules/

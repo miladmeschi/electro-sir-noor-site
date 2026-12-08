@@ -1,0 +1,13 @@
+# متن‌ها با LF ذخیره شوند (سازگاری با لینوکس/هاست)
+* text=auto eol=lf
+
+# فایل‌های دودویی دست نخورند
+*.ttf binary
+*.woff binary
+*.woff2 binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.gif binary
+*.ico binary
