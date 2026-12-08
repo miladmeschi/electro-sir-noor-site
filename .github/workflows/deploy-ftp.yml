@@ -2,14 +2,17 @@
 #  دیپلوی خودکار روی هاست از طریق FTP
 #  هر بار که به شاخهٔ main پوش می‌کنید، فایل‌ها روی هاست آپلود می‌شوند.
 #
-#  سه Secret لازم است (Settings → Secrets and variables → Actions):
+#  Secretهای لازم (Settings → Secrets and variables → Actions):
 #      FTP_SERVER    مثلاً ftp.electrosirnour.ir
 #      FTP_USERNAME  نام کاربری FTP هاست
 #      FTP_PASSWORD  رمز FTP
 #      FTP_DIR       (اختیاری) مثلاً /public_html/  — پیش‌فرض: ./
 #
-#  اگر هاست شما FTP ندارد یا IPهای خارجی را بلاک می‌کند،
-#  این فایل را پاک کنید و از آپلود دستی استفاده کنید.
+#  امنیت:
+#   * اکشن FTP به یک commit ثابت (SHA) پین شده تا اگر تگ v4.3.4 جابه‌جا شد،
+#     کد مخرب اجرا نشود. برای ارتقا، SHA نسخهٔ جدید را از صفحهٔ اکشن بردارید.
+#   * مجوز توکن این ورک‌فلو فقط خواندن (contents: read) است.
+#   * اگر هاست FTP امن (FTPS) دارد، خط protocol را از کامنت خارج کنید.
 # ============================================================================
 name: Deploy to host
 
@@ -18,25 +21,35 @@ on:
     branches: [ main ]
   workflow_dispatch:        # اجرای دستی از تب Actions
 
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-host
+  cancel-in-progress: true
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
       - name: Upload files via FTP
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.4
+        uses: SamKirkland/FTP-Deploy-Action@8a24039354ee91000cb948cb4a1dbdf1a1b94a3c # v4.3.4
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           server-dir: ${{ secrets.FTP_DIR || './' }}
+          # protocol: ftps
           # فایل‌های مخصوص گیت‌هاب و راهنما به هاست نمی‌روند
           exclude: |
             **/.git*
             **/.github/**
             **/README.md
             **/GITHUB.md
+            **/SECURITY.md
             **/push-to-github.ps1
             **/*.zip
