@@ -801,6 +801,54 @@ a.contact-row:hover { transform: translateX(-4px); border-color: var(--line-gold
 .form-privacy { font-size: 0.76rem; color: #6b8299; margin-top: 12px; line-height: 1.7; text-align: center; }
 
 /* ==========================================================================
+   ثبت نظر مشتری
+   ========================================================================== */
+.review-card {
+    max-width: 760px;
+    margin: 26px auto 0;
+}
+.review-head { text-align: center; margin-bottom: 18px; }
+.review-head .eyebrow { margin-bottom: 10px; }
+.review-head h3 { margin-bottom: 6px; }
+.review-head p { font-size: 0.86rem; color: #5a7690; }
+
+.rating-field { border: 0; padding: 0; margin: 0 0 14px; }
+.rating-field legend {
+    font-weight: 700;
+    color: var(--blue-dark);
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    padding: 0;
+}
+.rating-input { display: flex; gap: 4px; }
+
+.star-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 2rem;
+    line-height: 1;
+    padding: 0 3px;
+    color: #d5dde7;
+    transition: transform 0.15s, color 0.15s, text-shadow 0.15s;
+}
+.star-btn:hover { transform: scale(1.12); }
+.star-btn.is-on {
+    color: var(--gold);
+    text-shadow: 0 0 14px rgba(255, 204, 0, 0.6);
+    transform: scale(1.08);
+}
+
+.rating-caption {
+    display: block;
+    font-size: 0.8rem;
+    color: #6b8299;
+    margin-top: 6px;
+}
+.rating-caption.is-error { color: var(--red); font-weight: 700; }
+
+/* ==========================================================================
    فوتر
    ========================================================================== */
 .footer {
