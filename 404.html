@@ -3,21 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex">
-    <title>صفحه پیدا نشد | الکترو سیر نور</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1a2e'/%3E%3Cpath d='M36 8 18 36h12l-4 20 20-30H34l2-18z' fill='%23ffcc00'/%3E%3C/svg%3E">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <title>خطای 404 - اتصال قطع شد</title>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Vazirmatn', Tahoma, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+            max-width: 500px;
+            width: 90%;
+            position: relative;
+        }
+
+        /* افکت نوار زرد رنگ هشدار (مثل نوارهای ساختمانی) */
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: repeating-linear-gradient(
+                45deg,
+                #ffc107,
+                #ffc107 10px,
+                #333 10px,
+                #333 20px
+            );
+            border-radius: 20px 20px 0 0;
+        }
+
+        .icon-container {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 900;
+            color: #1a202c;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #718096;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #2563eb;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+        }
+
+        /* انیمیشن برای آیکون */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        /* استایل اختصاصی برای موبایل */
+        @media (max-width: 480px) {
+            h1 { font-size: 22px; }
+            p { font-size: 14px; }
+            .icon-container { font-size: 60px; }
+        }
+    </style>
 </head>
 <body>
-    <main class="error-wrap">
-        <div class="hero-card error-card">
-            <div class="error-emoji" aria-hidden="true">🔌</div>
-            <h1 class="hero-title error-title">صفحه پیدا نشد</h1>
-            <p class="hero-text">آدرسی که وارد کرده‌اید وجود ندارد یا جابه‌جا شده است.</p>
-            <div class="cta-buttons">
-                <a class="cta-btn cta-order" href="/">بازگشت به صفحه اصلی</a>
-            </div>
-        </div>
-    </main>
+
+    <div class="container">
+        <div class="icon-container">⚡</div>
+        <h1>اوه! مدار قطع شد (404)</h1>
+        <p>
+            به نظر می‌رسد صفحه‌ای که به دنبال آن هستید، جابه‌جا شده یا هرگز وجود نداشته است. 
+            نگران نباشید، مهندسین ما در حال بررسی اتصالات هستند!
+        </p>
+        <a href="/" class="btn">بازگشت به جریان اصلی</a>
+    </div>
+
 </body>
 </html>
