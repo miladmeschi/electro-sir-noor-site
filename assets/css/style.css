@@ -976,3 +976,7 @@ a.contact-row:hover { transform: translateX(-4px); border-color: var(--line-gold
     body { background: #fff; color: #000; }
     .section, .hero { padding: 12px 0; }
 }
+#heroCard {
+    transition: transform 0.35s ease-out;
+    will-change: transform;
+}

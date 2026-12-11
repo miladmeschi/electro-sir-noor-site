@@ -170,7 +170,7 @@
         rafId = requestAnimationFrame(frame);
     }
 
-    /* --- تعامل با ماوس: جرقه + رعد + چرخش سه‌بعدی کارت هیرو --- */
+    /* --- تعامل با ماوس: جرقه + رعد + چرخش سه‌بعدی ملایم کارت هیرو --- */
     var heroCard = document.getElementById('heroCard');
     var tiltEnabled = !isTouch && heroCard;
 
@@ -182,10 +182,11 @@
             var rect = heroCard.getBoundingClientRect();
             var cx = rect.left + rect.width / 2;
             var cy = rect.top + rect.height / 2;
-            var ry = ((mouseX - cx) / (rect.width / 2)) * 3.5;
-            var rx = ((mouseY - cy) / (rect.height / 2)) * -3.5;
+            // ضریب‌ها ملایم‌تر شده‌اند: از 3.5 به 1.2 و translateZ از 6px به 3px
+            var ry = ((mouseX - cx) / (rect.width / 2)) * 1.2;
+            var rx = ((mouseY - cy) / (rect.height / 2)) * -1.2;
             heroCard.style.transform =
-                'perspective(1200px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) translateZ(6px)';
+                'perspective(1200px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) translateZ(3px)';
         }
 
         if (Math.random() < 0.07) {
