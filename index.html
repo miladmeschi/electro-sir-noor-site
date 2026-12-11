@@ -124,6 +124,10 @@
         <section class="hero" id="home">
             <div class="hero-float">
                 <div class="hero-card" id="heroCard">
+                    <span class="hero-badge">
+                        <span class="dot" aria-hidden="true">
+                       
+
                     <div class="hero-emoji" aria-hidden="true">⚡💡</div>
 
                     <h1 class="hero-title">
@@ -160,7 +164,7 @@
 
         <!-- ================= آمار ================= -->
         <section class="stats-band" aria-label="دستاوردها در یک نگاه">
-            <div class="stats-grid" style="grid-template-columns:repeat(3,1fr);max-width:900px;margin:0 auto;justify-content:center;">
+            <div class="stats-grid">
                 <div class="stat">
                     <div class="stat-value" data-count="8" data-suffix="+">۱۵+</div>
                     <div class="stat-label">سال تجربه</div>
@@ -172,6 +176,10 @@
                 <div class="stat">
                     <div class="stat-value" data-count="24" data-suffix="/۷">۲۴/۷</div>
                     <div class="stat-label">پشتیبانی و امداد</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value" data-count="98" data-suffix="٪">۹۸٪</div>
+                    <div class="stat-label">رضایت مشتریان</div>
                 </div>
             </div>
         </section>
@@ -242,7 +250,7 @@
             <div class="section-inner">
                 <div class="section-head reveal">
                     <span class="eyebrow">چرا الکترو سیر نور</span>
-                    <h2>کاری که بدون دلهره تحویل می‌گیرید</h2>
+                    <h2>کاری که بدون دلهره تحویل بگیرید</h2>
                     <p>ما می‌دانیم که بیشتر نگرانی مشتری‌ها قیمت نامشخص و کیفیت کار است؛ هر دو را حل کرده‌ایم.</p>
                 </div>
 
@@ -271,112 +279,61 @@
             </div>
         </section>
 
-        
-<!-- ================= نمونه‌کارها ================= -->
-<!-- ================= نمونه‌کارها ================= -->
-<section class="section" id="work">
-    <div class="section-inner">
-        <div class="section-head reveal">
-            <span class="eyebrow">نمونه‌کارها</span>
-            <h2>چند قلم از کارهایی که انجام داده‌ایم</h2>
-            <p>گوشه‌ای از پروژه‌های اجراشده؛ تصاویر واقعی کارهای شما را در همین بخش جایگزین کنید.</p>
-        </div>
+        <!-- ================= نمونه‌کارها ================= -->
+        <section class="section" id="work">
+            <div class="section-inner">
+                <div class="section-head reveal">
+                    <span class="eyebrow">نمونه‌کارها</span>
+                    <h2>چند قلم از کارهایی که انجام داده‌ایم</h2>
+                    <p>گوشه‌ای از پروژه‌های اجراشده؛ تصاویر واقعی کارهای شما را در همین بخش جایگزین کنید.</p>
+                </div>
 
-        <div class="work-grid" style="grid-template-columns:repeat(3,1fr);">
-
-            <!-- ۱: برق‌کشی ویلا -->
-            <article class="work-card reveal">
-                <div class="work-thumb work-1" style="position:relative;overflow:hidden;min-height:220px;">
-                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
-                         alt="برق‌کشی کامل ویلا - نمونه‌کار الکترو سیر نور"
-                         loading="lazy" width="800" height="600"
-                         style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
-                    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,26,46,.2),rgba(10,26,46,.55));"></span>
+                <div class="work-grid">
+                    <article class="work-card reveal">
+                        <div class="work-thumb work-1"><span aria-hidden="true">🏠</span></div>
+                        <div class="work-body">
+                            <h3>برق‌کشی کامل ویلا</h3>
+                            <span class="work-tag">سیم‌کشی · نور</span>
+                        </div>
+                    </article>
+                    <article class="work-card reveal">
+                        <div class="work-thumb work-2"><span aria-hidden="true">🏢</span></div>
+                        <div class="work-body">
+                            <h3>تابلو برق مجتمع تجاری</h3>
+                            <span class="work-tag">تابلو برق · رویان</span>
+                        </div>
+                    </article>
+                    <article class="work-card reveal">
+                        <div class="work-thumb work-3"><span aria-hidden="true">💡</span></div>
+                        <div class="work-body">
+                            <h3>روشنایی هوشمند دفتر</h3>
+                            <span class="work-tag">هوشمندسازی · نوشهر</span>
+                        </div>
+                    </article>
+                    <article class="work-card reveal">
+                        <div class="work-thumb work-4"><span aria-hidden="true">📹</span></div>
+                        <div class="work-body">
+                            <h3>سیستم نظارتی فروشگاه</h3>
+                            <span class="work-tag">دوربین مداربسته · چالوس</span>
+                        </div>
+                    </article>
+                    <article class="work-card reveal">
+                        <div class="work-thumb work-5"><span aria-hidden="true">🏭</span></div>
+                        <div class="work-body">
+                            <h3>برق‌رسانی کارگاه صنعتی</h3>
+                            <span class="work-tag">برق صنعتی · نور</span>
+                        </div>
+                    </article>
+                    <article class="work-card reveal">
+                        <div class="work-thumb work-6"><span aria-hidden="true">🔧</span></div>
+                        <div class="work-body">
+                            <h3>عیب‌یابی و رفع اتصالی</h3>
+                            <span class="work-tag">عیب‌یابی · محمودآباد</span>
+                        </div>
+                    </article>
                 </div>
-                <div class="work-body">
-                    <h3>برق‌کشی کامل ویلا</h3>
-                    <span class="work-tag">سیم‌کشی ساختمان</span>
-                </div>
-            </article>
-
-            <!-- ۲: تابلو برق تجاری -->
-            <article class="work-card reveal">
-                <div class="work-thumb work-2" style="position:relative;overflow:hidden;min-height:220px;">
-                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80"
-                         alt="تابلو برق مجتمع تجاری - تابلو برق الکترو سیر نور"
-                         loading="lazy" width="800" height="600"
-                         style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
-                    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,26,46,.2),rgba(10,26,46,.55));"></span>
-                </div>
-                <div class="work-body">
-                    <h3>تابلو برق مجتمع تجاری</h3>
-                    <span class="work-tag">تابلو برق</span>
-                </div>
-            </article>
-
-            <!-- ۳: روشنایی هوشمند -->
-            <article class="work-card reveal">
-                <div class="work-thumb work-3" style="position:relative;overflow:hidden;min-height:220px;">
-                    <img src="https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?auto=format&fit=crop&w=800&q=80"
-                         alt="روشنایی هوشمند دفتر کار - هوشمندسازی روشنایی الکترو سیر نور"
-                         loading="lazy" width="800" height="600"
-                         style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
-                    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,26,46,.2),rgba(10,26,46,.55));"></span>
-                </div>
-                <div class="work-body">
-                    <h3>روشنایی هوشمند دفتر</h3>
-                    <span class="work-tag">هوشمندسازی</span>
-                </div>
-            </article>
-
-            <!-- ۴: دوربین مداربسته -->
-            <article class="work-card reveal">
-                <div class="work-thumb work-4" style="position:relative;overflow:hidden;min-height:220px;">
-                    <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=800&q=80"
-                         alt="نصب دوربین مداربسته و سیستم نظارتی فروشگاه - الکترو سیر نور"
-                         loading="lazy" width="800" height="600"
-                         style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
-                    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,26,46,.2),rgba(10,26,46,.55));"></span>
-                </div>
-                <div class="work-body">
-                    <h3>سیستم نظارتی فروشگاه</h3>
-                    <span class="work-tag">دوربین مداربسته</span>
-                </div>
-            </article>
-
-            <!-- ۵: برق صنعتی -->
-            <article class="work-card reveal">
-                <div class="work-thumb work-5" style="position:relative;overflow:hidden;min-height:220px;">
-                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80"
-                         alt="برق‌رسانی کارگاه و کارخانه صنعتی - برق صنعتی الکترو سیر نور"
-                         loading="lazy" width="800" height="600"
-                         style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
-                    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,26,46,.2),rgba(10,26,46,.55));"></span>
-                </div>
-                <div class="work-body">
-                    <h3>برق‌رسانی کارگاه صنعتی</h3>
-                    <span class="work-tag">برق صنعتی</span>
-                </div>
-            </article>
-
-            <!-- ۶: عیب‌یابی -->
-            <article class="work-card reveal">
-                <div class="work-thumb work-6" style="position:relative;overflow:hidden;min-height:220px;">
-                    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80"
-                         alt="عیب‌یابی و رفع اتصالی برق ساختمان - تخصصی الکترو سیر نور"
-                         loading="lazy" width="800" height="600"
-                         style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
-                    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,26,46,.2),rgba(10,26,46,.55));"></span>
-                </div>
-                <div class="work-body">
-                    <h3>عیب‌یابی و رفع اتصالی</h3>
-                    <span class="work-tag">عیب‌یابی برق</span>
-                </div>
-            </article>
-
-        </div>
-    </div>
-</section>
+            </div>
+        </section>
 
         <!-- ================= فرآیند کار ================= -->
         <section class="section section-alt" id="process">
@@ -409,6 +366,35 @@
                         <p>تست نهایی، تحویل فاکتور و شروع دوره ضمانت ۱۲ ماهه.</p>
                     </li>
                 </ol>
+            </div>
+        </section>
+
+        <!-- ================= نظرات ================= -->
+        <section class="section" id="testimonials">
+            <div class="section-inner">
+                <div class="section-head reveal">
+                    <span class="eyebrow">نظر مشتریان</span>
+                    <h2>اعتمادشان را با کار خوب به دست آوردیم</h2>
+                    <p>چند نظر از کسانی که با ما کار کرده‌اند.</p>
+                </div>
+
+                <div class="cards-grid">
+                    <figure class="quote-card reveal">
+                        <div class="stars" aria-label="۵ از ۵">★★★★★</div>
+                        <blockquote>سریع آمدند، مشکل اتصالی را پیدا کردند و توضیح دادند علتش چه بوده. کارشان تمیز بود.</blockquote>
+                        <figcaption>سعید رضایی <span>· صاحب ویلا، نور</span></figcaption>
+                    </figure>
+                    <figure class="quote-card reveal">
+                        <div class="stars" aria-label="۵ از ۵">★★★★★</div>
+                        <blockquote>برای مغازه‌ام دوربین نصب کردند. قیمت را از قبل گفتند و همان شد؛ بدون هزینه اضافه.</blockquote>
+                        <figcaption>مریم احمدی <span>· فروشگاه، چالوس</span></figcaption>
+                    </figure>
+                    <figure class="quote-card reveal">
+                        <div class="stars" aria-label="۵ از ۵">★★★★★</div>
+                        <blockquote>تابلو برق ساختمان را کامل بازسازی کردند و یک سال است هیچ مشکلی نداشته‌ایم.</blockquote>
+                        <figcaption>حسین کریمی <span>· مدیر مجتمع، رویان</span></figcaption>
+                    </figure>
+                </div>
             </div>
         </section>
 
@@ -476,6 +462,13 @@
                                 <span class="contact-value" dir="ltr">۰۹۱۲ ۷۷۴ ۴۸۶۷</span>
                             </span>
                         </a>
+                        <a class="contact-row" href="https://t.me/electro_sir_noor" target="_blank" rel="noopener">
+                            <span class="contact-icon" aria-hidden="true">✈️</span>
+                            <span>
+                                <span class="contact-label">تلگرام</span>
+                                <span class="contact-value" dir="ltr">@electro_sir_noor</span>
+                            </span>
+                        </a>
                         <div class="contact-row">
                             <span class="contact-icon" aria-hidden="true">📍</span>
                             <span>
@@ -532,8 +525,6 @@
 
                             <button type="submit" class="btn btn-gold btn-block">ارسال در واتساپ</button>
                             
-                               
-                            </p>
                         </form>
                     </div>
                 </div>
@@ -582,8 +573,9 @@
             </div>
         </div>
 
-        <div class="footer-bottom" style="justify-content:center;text-align:center;">
+        <div class="footer-bottom">
             <span>© <span id="year">۱۴۰۵</span> الکترو سیر نور — تمامی حقوق محفوظ است.</span>
+            
         </div>
     </footer>
 
